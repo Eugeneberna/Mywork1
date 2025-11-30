@@ -1,0 +1,25 @@
+name: medimultibert-env
+channels:
+  - defaults
+  - pytorch
+  - conda-forge
+
+dependencies:
+  - python=3.10.13
+  - numpy=1.26.4
+  - pandas=2.2.1
+  - scikit-learn=1.3.2
+  - tqdm=4.66.1
+  - matplotlib=3.8.2
+  - seaborn=0.13.1
+  - pyyaml=6.0.1
+
+  - pytorch=2.1.2
+  - torchvision=0.16.2
+  - torchaudio=2.1.2
+  - cpuonly  # remove this line if using GPU
+
+  - pip:
+      - transformers==4.36.2
+      - sentencepiece==0.1.99
+      - tokenizers==0.15.1
